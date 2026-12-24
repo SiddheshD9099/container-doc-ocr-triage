@@ -1,0 +1,21 @@
+ocr:
+  lang: "eng"
+  psm_modes: [6, 4]
+  min_char_confidence: 65.0
+  tesseract_cmd: "" # Optional override, e.g. C:/Program Files/Tesseract-OCR/tesseract.exe
+
+quality:
+  blur_laplacian_min: 80.0
+  low_light_mean_min: 65.0
+  glare_clip_ratio_max: 0.08
+  target_dpi: 250
+
+triage:
+  auto_accept_min_conf: 82.0
+  total_tolerance_abs: 0.05
+  require_valid_iso6346_for_auto: true
+
+paths:
+  db_path: "reports/triage_audit.db"
+  csv_path: "reports/triage_report.csv"
+  html_path: "reports/triage_report.html"

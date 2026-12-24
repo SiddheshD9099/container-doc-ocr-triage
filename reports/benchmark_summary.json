@@ -1,0 +1,5 @@
+{
+  "documents_processed": 3,
+  "latency_p50_ms": 1082.51,
+  "latency_p95_ms": 1606.57
+}
